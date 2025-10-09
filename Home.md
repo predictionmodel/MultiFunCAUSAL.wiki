@@ -18,17 +18,15 @@ Here's a general overview of the MultiFun-PRS workflow:
 
 
 
-A typical MultiFun-PRS workflow consists of the following two steps:
+A typical MultiFun-CAUSAL workflow consists of the following three steps:
 
-Step 1: MultiFun-CAUASL, including
+Step 1: MultiFun, including
 
- (i) leverage functional annotations with a classification using summary statistics to predict the prior causal probabilities;
+ (i) leveraging functional annotations with a classification to predict the prior causal probabilities for each omics layer;
 
-(ii) integrate the prior causal probability across multiple omics layers to generate a unified prior, referred to as MultiFun-CAUSAL. 
+(ii) integrating the prior causal probability from multi-omics to derive MultiFun using two multi-omics integration strategies: MAX and MKL. 
 
-Step 2: MultiFun-PRS, including 
+Step 2: MultiFun-CAU, including identifying potential causal SNPs from functionally informed fine mapping.
 
-(i) identify potential causal SNPs from functionally-informed fine mapping using Multi-CAUSAL prior;
-
-(ii) construct the  polygenic risk score, termed MultiFun-PRS.
+Step 3: MultiFun-PRS, including constructing MultiFun-PRS using putative causal SNPs.
 
